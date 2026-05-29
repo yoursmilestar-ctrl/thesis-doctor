@@ -1,0 +1,7 @@
+interface:
+  display_name: "Thesis Doctor"
+  short_description: "Review Chinese thesis proposals or midterm reports and build a final-thesis completion plan."
+  default_prompt: "Use $thesis-doctor to review my proposal or midterm report, identify thesis-finalization gaps, and produce a safe final-paper revision plan without inventing data or references."
+
+policy:
+  allow_implicit_invocation: true
